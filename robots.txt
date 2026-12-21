@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jingkraksan-jpg.github.io/haramain-live/sitemap.xml
